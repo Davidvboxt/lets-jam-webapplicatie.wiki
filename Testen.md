@@ -18,3 +18,8 @@ Ik had inplaats van labels spans gebruikt. Dit heb ik nu verandert naar labels e
 De 3 rollen component heeft een 100% score. Om er zeker van te zijn dat er geen aandachtspunten zijn heb ik de component ook in een W3 Validatie test gestopt maar daar kwam helaas ook geen negatief resultaat uit.
 
 <img width="1013" alt="image" src="https://github.com/Davidvboxt/lets-jam-webapplicatie/assets/112856021/9ce85a76-4d68-42a4-ac97-7f27787b686a">
+
+## Browser test
+Om te kijken of mijn component in elke browser het doet open ik de website in crome, edge en firefox. Het enigste wat mij opvalt is dat in firebox de sorteer functie een donkere achtergrond kleur heeft dan de andere browser.
+
+<img width="1266" alt="image" src="https://github.com/Davidvboxt/lets-jam-webapplicatie/assets/112856021/a16ae671-a7fe-40a5-b720-f906de64a7b9">
