@@ -20,7 +20,7 @@ De 3 rollen component heeft een 100% score. Om er zeker van te zijn dat er geen 
 <img width="1013" alt="image" src="https://github.com/Davidvboxt/lets-jam-webapplicatie/assets/112856021/9ce85a76-4d68-42a4-ac97-7f27787b686a">
 
 ## Browser test
-Om te kijken of mijn component in elke browser het doet open ik de website in crome, edge en firefox. Het enigste wat mij opvalt is dat in firebox de sorteer functie een donkere achtergrond kleur heeft dan de andere browser.
+Om te kijken of mijn component in elke browser het doet open ik de website in crome, edge en firefox. Het enigste wat mij opvalt is dat in firebox de sorteer functie een donkere achtergrond kleur heeft dan de andere browser. Maar wat betreft functionaliteit werkt het bij alle 3 de browsers goed.
           
 1. Edge                     2. Crome                        3. Firefox
 <img width="1266" alt="image" src="https://github.com/Davidvboxt/lets-jam-webapplicatie/assets/112856021/a16ae671-a7fe-40a5-b720-f906de64a7b9">
