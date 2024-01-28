@@ -6,7 +6,7 @@ Ik heb ook de buttons van de rollen component geschets in 3 lagen: html, css en 
 
 ## Sorteer & Filteren
 
-Mohamed en David hebben een schets gemaakt voor de filter en sorteer functie. Met overleg met de opdrachtgever hebben we een goedkeurig gekregen om verder te gaan naar bouw fase.
+Mohamed en ik hebben een schets gemaakt voor de filter en sorteer functie. Met overleg met de opdrachtgever hebben we een goedkeurig gekregen om verder te gaan naar bouw fase.
 
 <img width="342" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/da9ca56b-6613-4910-84b8-b59df43e7e4e">
 
