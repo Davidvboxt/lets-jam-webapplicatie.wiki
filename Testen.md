@@ -13,7 +13,7 @@ De score voor dit component is best hoog. De enige problemen die ik tegen kwamen
 
 Ik had inplaats van labels spans gebruikt. Dit heb ik nu verandert naar labels en heb ik de input checkboxes een passende naam geven.
 
-## De 3 rollen
+## De 3 rollen component
 
 De 3 rollen component heeft een 100% score. Om er zeker van te zijn dat er geen aandachtspunten zijn heb ik de component ook in een W3 Validatie test gestopt maar daar kwam helaas ook geen negatief resultaat uit.
 
